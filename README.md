@@ -73,7 +73,7 @@ Account data travels between Meta Ads and your agent through AdPlug's servers at
 ## Support and links
 
 - Email [support@adplug.app](mailto:support@adplug.app) and Daniel Popa, AdPlug's founder, will reply, usually the same business day.
-- Website: [adplug.app/guides/meta-ads](https://adplug.app/guides/meta-ads)
+- Website: [adplug.app/integrations/meta-ads](https://adplug.app/integrations/meta-ads)
 - Setup guide: [adplug.app/guides/meta-ads](https://adplug.app/guides/meta-ads)
 - Every ad platform in one connector: [adplug-app/adplug-cursor-plugin](https://github.com/adplug-app/adplug-cursor-plugin)
 

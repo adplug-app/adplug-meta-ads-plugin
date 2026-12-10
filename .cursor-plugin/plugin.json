@@ -8,7 +8,7 @@
     "email": "support@adplug.app"
   },
   "publisher": "MEANDATA IT SRL",
-  "homepage": "https://adplug.app/guides/meta-ads",
+  "homepage": "https://adplug.app/integrations/meta-ads",
   "repository": "https://github.com/adplug-app/adplug-meta-ads-plugin",
   "license": "MIT",
   "logo": "assets/logo.png",
