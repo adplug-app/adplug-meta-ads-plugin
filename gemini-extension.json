@@ -1,0 +1,12 @@
+{
+  "name": "meta-ads-by-adplug",
+  "version": "1.0.0",
+  "description": "Manage and optimise Meta Ads (Facebook and Instagram) from a chat. Find out why ads aren't delivering, compare placements and audiences, and make campaign changes.",
+  "mcpServers": {
+    "adplug-meta-ads": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp/meta-ads"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
