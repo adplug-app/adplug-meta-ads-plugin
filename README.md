@@ -60,7 +60,7 @@ There's no API key or client ID to set up. Sign-in is OAuth 2.1 with dynamic cli
 ## What your agent can do
 
 - **Reads:** your ad accounts, Facebook Pages and linked Instagram accounts, in one call. Account, campaign, ad set and ad performance, with breakdowns by age and gender, placement, device and country, and your choice of attribution window. Campaigns, ad sets, ads, audiences, catalogues, product sets and lead forms. A delivery check that says why an ad isn't running and what to fix. Targeting search for interests, locations, job titles and more, with an audience size estimate. Meta's public Ad Library, to look up a competitor's ads. Meta's [Ad Library API](https://www.facebook.com/ads/library/api) only returns a commercial ad if it was shown in the EU, and Meta asks you to confirm your identity once before your first search.
-- **Changes:** create and edit campaigns, ad sets and ads. Pause, switch on, archive or delete them. Budgets, bids and spend caps. Custom audiences, lookalikes, catalogues, product sets, lead forms, automated rules, A/B tests and custom conversions. A new ad runs an existing creative or one of your Page's posts.
+- **Changes:** create and edit campaigns, ad sets and ads. Pause, switch on, archive or delete them. Budgets, bids and spend caps. Custom audiences, lookalikes, catalogues, product sets, lead forms, automated rules, A/B tests and custom conversions. A new ad can run a new image or video, an existing creative or one of your Page's posts.
 
 `adplug_get_status` tells the agent whether Meta Ads is connected and what your plan allows.
 
