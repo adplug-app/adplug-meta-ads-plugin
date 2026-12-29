@@ -1,6 +1,6 @@
 # Meta Ads MCP by AdPlug, for Grok Bot, Cursor and Gemini CLI
 
-AdPlug is a hosted MCP server that safely connects Meta Ads to Grok Bot and Cursor.
+AdPlug is a hosted MCP server that safely connects Meta Ads to Grok Bot, Cursor and Gemini CLI.
 
 Your agent can check campaigns, flag what needs attention and, on a paid plan, make the changes you approve.
 
@@ -52,7 +52,7 @@ Gemini CLI uses two files from this repo: `gemini-extension.json`, which has the
 
 ## What you need
 
-- An AdPlug account. The free plan connects one ad platform, comes with a monthly request limit and is view only: your agent can read your accounts and preview changes, but not apply them. A paid plan lets the agent make changes: see [adplug.app/pricing](https://adplug.app/pricing).
+- An AdPlug account. The free plan connects one ad platform and is view only: your agent can read your accounts and preview changes, but not apply them. A paid plan lets the agent make changes: see [adplug.app/pricing](https://adplug.app/pricing).
 - Meta Ads connected once in AdPlug, at [adplug.app/dashboard/connections](https://adplug.app/dashboard/connections), with your own Facebook sign-in.
 
 There's no API key or client ID to set up. Sign-in is OAuth 2.1 with dynamic client registration and PKCE.
